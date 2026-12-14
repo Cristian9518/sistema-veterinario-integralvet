@@ -545,7 +545,7 @@ Puedo preparar una demostración guiada de 20 minutos y una propuesta por fases.
 
 ## Privacidad y licencia
 
-- Todos los nombres de clientes, usuarios, productos y cifras son ficticios o de demostración.
+- Los nombres de clientes y usuarios, las cifras y el contenido operativo son ficticios o de demostración.
 - Las fotografías, el logotipo, el nombre comercial y los datos de contacto del cliente fueron sustituidos.
-- Las marcas de terceros pertenecen a sus titulares.
+- Las marcas de productos y de terceros pertenecen a sus titulares.
 - El contenido de este repositorio se publica únicamente con fines de presentación. Consulta **[LICENSE](LICENSE)** antes de reutilizarlo.
