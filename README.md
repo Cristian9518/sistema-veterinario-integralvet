@@ -31,6 +31,7 @@
 
 - [El contexto](#el-contexto)
 - [La solución](#la-solución)
+- [Qué lo hace diferente](#qué-lo-hace-diferente)
 - [Funcionalidades principales](#funcionalidades-principales)
 - [Punto de venta y pagos mixtos](#punto-de-venta-y-pagos-mixtos)
 - [Caja y cuentas por cobrar](#caja-y-cuentas-por-cobrar)
@@ -93,6 +94,25 @@ No es un ERP genérico ni una tienda en línea. Es una herramienta enfocada en l
 | **Controlar** | Caja con arqueo, inventario con movimientos, cartera con abonos y costos históricos por venta. |
 | **Administrar** | Productos, servicios, categorías, clientes, usuarios, permisos, configuración y auditoría. |
 | **Extender** | PWA instalable, diseño adaptable y servidor MCP para conectar asistentes de IA de forma controlada. |
+
+---
+
+## Qué lo hace diferente
+
+- **Desarrollo a medida, no una plantilla genérica.** El sistema se construyó alrededor de la operación real de una clínica veterinaria.
+- **Una sola aplicación para web, POS, caja, inventario y cartera.** Menos sistemas, menos duplicidad y menos cambio de contexto.
+- **POS rápido y táctil.** Búsqueda, atajos, carrito lateral, pagos mixtos y comprobantes.
+- **Control financiero real.** Caja con arqueo, cartera con abonos, costos históricos y reportes de margen.
+- **Inventario con trazabilidad.** Movimientos con usuario, cantidad anterior, cantidad nueva y origen.
+- **Edición masiva de productos.** Una herramienta familiar para quienes vienen de WooCommerce o de hojas de cálculo, con validación y auditoría.
+- **Aplicación instalable.** Se siente como software de escritorio o app móvil, sin tienda de aplicaciones.
+- **Integración con IA mediante MCP.** Consultas en lenguaje natural y preparación de ventas con confirmación.
+- **Permisos y auditoría.** Separación entre administración y operación.
+- **Base ampliable.** Agenda, historia clínica, WhatsApp, DIAN, contabilidad o equipos médicos pueden añadirse después.
+- **Independencia de WordPress y plugins.** Menos dependencia de actualizaciones, licencias y estructuras ajenas.
+- **Documentación y pruebas.** Suite automatizada y documentación técnica para mantenimiento.
+
+No se incluyen porcentajes de ahorro, incrementos de productividad ni testimonios porque no se han medido formalmente. Los beneficios descritos son funcionales y verificables en el sistema.
 
 ---
 
