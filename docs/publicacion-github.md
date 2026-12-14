@@ -1,6 +1,6 @@
 # Publicación en GitHub
 
-Este documento deja preparada la publicación del repositorio. **Todavía no se ha configurado un remoto ni se ha hecho push.** La publicación debe hacerse únicamente después de la revisión y aprobación del contenido.
+El repositorio está publicado en **https://github.com/Cristian9518/veterinary-pos-showcase**. Este documento conserva la configuración aplicada, la checklist de revisión y el procedimiento utilizado. Cualquier cambio futuro debe pasar de nuevo por la revisión de privacidad.
 
 ---
 
@@ -9,10 +9,11 @@ Este documento deja preparada la publicación del repositorio. **Todavía no se 
 | Campo | Valor |
 |---|---|
 | Nombre | `veterinary-pos-showcase` |
-| Ruta propuesta | `Cristian9518/veterinary-pos-showcase` |
-| Visibilidad | Público, después de la aprobación |
+| Ruta publicada | `Cristian9518/veterinary-pos-showcase` |
+| Visibilidad | Público |
+| Estado | Publicado |
 | Descripción | Caso de estudio de un sistema de gestión y POS para clínicas veterinarias |
-| Sitio web | No asignar todavía |
+| Sitio web | No asignado |
 | Rama principal | `main` |
 
 ---
@@ -117,49 +118,51 @@ No agregar topics genéricos como `web`, `app`, `software` o `programming`: no a
 
 ### Contenido
 
-- [ ] El README se entiende sin conocimientos técnicos.
-- [ ] Las funcionalidades actuales están separadas de las ampliaciones futuras.
-- [ ] Se aclara que los comprobantes son internos y no DIAN.
-- [ ] Se aclara que el proyecto está validado en local y requiere una fase de producción.
-- [ ] Se aclara que MCP se validó con Codex en ChatGPT Desktop.
-- [ ] Se aclara que la instalación PWA en dispositivos físicos está pendiente.
-- [ ] No se prometen ahorros, productividad ni testimonios no medidos.
-- [ ] Todas las cifras están marcadas como demostración.
+- [x] El README se entiende sin conocimientos técnicos.
+- [x] Las funcionalidades actuales están separadas de las ampliaciones futuras.
+- [x] Se aclara que los comprobantes son internos y no DIAN.
+- [x] Se aclara que el proyecto está validado en local y requiere una fase de producción.
+- [x] Se aclara que MCP se validó con Codex en ChatGPT Desktop.
+- [x] Se aclara que la instalación PWA en dispositivos físicos está pendiente.
+- [x] No se prometen ahorros, productividad ni testimonios no medidos.
+- [x] Todas las cifras están marcadas como demostración.
 
 ### Imágenes
 
-- [ ] Las rutas relativas del README funcionan.
-- [ ] Las capturas son WebP y conservan la legibilidad.
-- [ ] No hay logotipos, fotografías, nombres, teléfonos, correos ni tokens del cliente.
-- [ ] No hay datos financieros reales.
-- [ ] Las capturas móviles tienen la resolución correcta.
-- [ ] La imagen de previsualización social está definida.
+- [x] Las rutas relativas del README funcionan.
+- [x] Las capturas son WebP y conservan la legibilidad.
+- [x] No hay logotipos, fotografías, nombres, teléfonos, correos ni tokens del cliente.
+- [x] No hay datos financieros reales.
+- [x] Las capturas móviles tienen la resolución correcta.
+- [x] La previsualización social de GitHub carga con la imagen automática del repositorio.
 
 ### Seguridad
 
-- [ ] No hay `.env`, bases de datos, SQL, credenciales ni tokens.
-- [ ] No hay rutas internas ni infraestructura sensible.
-- [ ] No hay información de clientes reales.
-- [ ] No hay código fuente.
-- [ ] El repo no incluye archivos generados innecesarios.
+- [x] No hay `.env`, bases de datos, SQL, credenciales ni tokens.
+- [x] No hay rutas internas ni infraestructura sensible.
+- [x] No hay información de clientes reales.
+- [x] No hay código fuente.
+- [x] El repo no incluye archivos generados innecesarios.
 
 ### Git
 
-- [ ] `git status` está limpio después del commit inicial.
-- [ ] La rama principal se llama `main`.
-- [ ] El usuario y el correo local están configurados.
-- [ ] No hay remoto configurado todavía.
-- [ ] No se ha hecho push.
+- [x] `git status` está limpio después del commit inicial.
+- [x] La rama principal se llama `main`.
+- [x] El usuario y el correo local están configurados.
+- [x] Remoto `origin` configurado por HTTPS.
+- [x] Push de `main` completado y verificado.
 
 ---
 
-## 6. Pasos para publicar (después de la aprobación)
+## 6. Pasos de publicación (completados)
+
+Estos pasos ya se ejecutaron. Se conservan como referencia para futuras actualizaciones.
 
 1. Crear el repositorio vacío en GitHub con el nombre `veterinary-pos-showcase`.
 2. No inicializarlo con README, licencia ni `.gitignore` (ya existen en local).
 3. Configurar el remoto:
    ```bash
-   git remote add origin git@github.com:Cristian9518/veterinary-pos-showcase.git
+   git remote add origin https://github.com/Cristian9518/veterinary-pos-showcase.git
    ```
 4. Verificar la rama:
    ```bash
@@ -172,7 +175,7 @@ No agregar topics genéricos como `web`, `app`, `software` o `programming`: no a
 6. En GitHub, completar:
    - **About:** descripción breve.
    - **Topics:** los 13 topics recomendados.
-   - **Social preview:** una captura horizontal del panel o del POS.
+   - **Social preview:** GitHub genera una vista automática; opcionalmente se puede subir una personalizada.
 7. Revisar el README renderizado y todas las imágenes.
 8. Verificar que el repositorio no exponga información privada.
 9. Compartir el enlace únicamente después de la revisión final.
@@ -202,6 +205,21 @@ Para compartir el repositorio en LinkedIn, correo o portafolio:
 > Preparé un caso de estudio anonimizado con capturas, arquitectura, decisiones técnicas y límites del proyecto. No incluye el código fuente del cliente.
 >
 > Si tienes una clínica o conoces a alguien que necesite una solución similar, conversemos.
+
+---
+
+## 9. Verificación posterior a la publicación
+
+- Repositorio público: **https://github.com/Cristian9518/veterinary-pos-showcase**
+- Rama principal: `main`.
+- Descripción y 13 topics configurados.
+- Issues habilitados.
+- README renderizado correctamente.
+- 28 imágenes cargadas en el README: 10 badges y 18 capturas.
+- 18 capturas verificadas: 15 de escritorio y 3 móviles, en WebP.
+- Enlaces de perfil y de issues responden correctamente.
+- Historial de Git revisado: sin credenciales, tokens, código fuente ni datos privados.
+- Repositorio original del cliente sin modificaciones y sin publicar.
 
 ---
 
