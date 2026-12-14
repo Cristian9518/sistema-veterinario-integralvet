@@ -1,0 +1,44 @@
+# Licencia y condiciones de uso
+
+Copyright © 2026 Cristian9518. Todos los derechos reservados.
+
+Este repositorio contiene un **caso de estudio de portafolio**: documentación, capturas de pantalla y material de presentación sobre un sistema de gestión para clínicas veterinarias. **No contiene el código fuente del sistema.**
+
+## Lo que se permite
+
+- Ver el repositorio directamente en GitHub.
+- Compartir el enlace al repositorio.
+- Citar breves fragmentos de la documentación con atribución visible y un enlace al repositorio, para reseñas, discusión profesional o fines educativos.
+- Usar las capturas como referencia visual para evaluar el proyecto, sin modificarlas ni presentarlas como propias.
+
+## Lo que no se permite sin autorización escrita
+
+- Reproducir, distribuir o publicar total o parcialmente el texto, las capturas, el diseño o la documentación.
+- Modificar, transformar o crear obras derivadas.
+- Usar el material con fines comerciales, publicitarios o de captación de clientes.
+- Usar la identidad **Veterinaria Demo**, las capturas o el nombre del autor para sugerir respaldo, asociación o autoría.
+- Extraer, reconstruir o reutilizar el sistema descrito a partir de la documentación.
+
+## Código fuente
+
+El código fuente del sistema no forma parte de este repositorio y no se concede licencia alguna sobre él. Cualquier acceso al código, en su caso, se rige por un acuerdo separado.
+
+## Datos y privacidad
+
+- Todos los nombres, cifras, productos y datos de las capturas son ficticios o de demostración.
+- El nombre del cliente, su logotipo, sus fotografías y sus datos de contacto fueron anonimizados.
+- Las marcas de terceros mencionadas o mostradas pertenecen a sus respectivos titulares. Su mención no implica patrocinio ni asociación.
+
+## Sin garantía
+
+El material se proporciona “tal cual”, sin garantías de ningún tipo. El autor no se hace responsable del uso que terceros hagan de la información aquí publicada.
+
+## Permisos
+
+Para solicitar permiso de uso, abre un issue en este repositorio:
+
+https://github.com/Cristian9518/veterinary-pos-showcase/issues
+
+---
+
+**Nota:** esta licencia protege el contenido del repositorio. No es una licencia de código abierto y no debe interpretarse como una autorización para reutilizar el software descrito.
