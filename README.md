@@ -1,10 +1,10 @@
-# Veterinaria Demo · Software de gestión para clínicas veterinarias
+# IntegralVet · Sistema de gestión veterinaria
 
 **Caso de estudio de un sistema a medida: punto de venta, caja, inventario, cartera, PWA e integración con IA.**
 
 > **Repositorio de presentación.** Aquí se documenta el problema, la solución, la arquitectura y las capturas del sistema. **No se publica el código fuente.**
 >
-> El nombre del cliente, su logotipo, sus fotografías y sus datos de contacto fueron anonimizados. La identidad **Veterinaria Demo** es ficticia y todas las cifras que aparecen en las capturas pertenecen a un entorno de demostración.
+> El cliente autorizó la presentación del proyecto con el nombre **IntegralVet**. Los logotipos, fotografías, datos de contacto y datos sensibles se mantienen anonimizados; las cifras visibles pertenecen a un entorno de demostración.
 
 <p align="center">
   <img alt="Laravel" src="https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white">
@@ -20,10 +20,10 @@
 </p>
 
 <p align="center">
-  <img src="screenshots/desktop/02-dashboard.webp" alt="Panel de inicio de Veterinaria Demo" width="100%">
+  <img src="screenshots/desktop/02-dashboard.webp" alt="Panel de inicio de IntegralVet" width="100%">
 </p>
 
-<p align="center"><em>Panel de inicio. Datos de demostración, identidad anonimizada.</em></p>
+<p align="center"><em>Panel de inicio de IntegralVet. Datos de demostración y datos sensibles anonimizados.</em></p>
 
 ---
 
@@ -72,7 +72,7 @@ Los problemas principales eran:
 
 ## La solución
 
-**Veterinaria Demo** es una aplicación de gestión construida a medida para la operación diaria de una clínica veterinaria. Reúne en un solo sistema:
+**IntegralVet** es una aplicación de gestión construida a medida para la operación diaria de una clínica veterinaria. Reúne en un solo sistema:
 
 - La **web pública** de la clínica.
 - El **panel administrativo** con indicadores y alertas.
@@ -287,7 +287,7 @@ Una herramienta pensada para quienes vienen de WooCommerce o de hojas de cálcul
 ## Web pública
 
 <p align="center">
-  <img src="screenshots/desktop/01-web-publica.webp" alt="Web pública anonimizada de Veterinaria Demo" width="100%">
+  <img src="screenshots/desktop/01-web-publica.webp" alt="Web pública anonimizada de IntegralVet" width="100%">
 </p>
 
 <p align="center"><em>Las fotografías originales del cliente fueron sustituidas por gráficos neutrales por privacidad.</em></p>
