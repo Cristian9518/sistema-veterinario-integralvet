@@ -134,7 +134,7 @@ Inventario funcional del sistema con datos de demostración. Todas las pantallas
 
 ## 17. Pendiente de validación o no implementado
 
-**Pendiente antes de producción:** instalación PWA en dispositivos físicos, impresora térmica, lector de códigos, cajón de dinero, migración de datos reales, copias de seguridad y restauración, HTTPS, monitoreo, pruebas de carga y decisión DIAN.
+**Por validar o documentar:** instalación PWA en dispositivos físicos, impresora térmica, lector de códigos, cajón de dinero, migración de datos reales, copias de seguridad y restauración, HTTPS, monitoreo, pruebas de carga y decisión DIAN.
 
 **No implementado:** agenda de citas, historia clínica propia, carné de vacunación, seguimiento de tratamientos, WhatsApp automatizado, recordatorios, facturación electrónica DIAN, contabilidad, equipos médicos, multi-sede, portal del cliente, fidelización.
 

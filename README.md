@@ -412,7 +412,7 @@ No hay porcentajes de ahorro, incrementos de productividad ni testimonios invent
 
 Web pública, panel, POS, carrito, precios editables, descuentos, pagos mixtos, crédito, abonos, caja con arqueo, productos, servicios, categorías, inventario, movimientos, edición masiva, clientes, pacientes, cuentas abiertas, integración de lectura con Recorvet, reportes, configuración, métodos de pago, roles, auditoría, reembolsos, anulaciones, PWA e integración MCP con OAuth 2.0.
 
-### Pendiente de validación o configuración antes de producción
+### Pendiente de validación o documentación
 
 - Instalación de la PWA en dispositivos físicos Windows, Android e iOS.
 - Impresión térmica, lector de códigos y cajón de dinero en hardware real.
@@ -423,7 +423,7 @@ Web pública, panel, POS, carrito, precios editables, descuentos, pagos mixtos, 
 - Autorización para el tratamiento de datos personales.
 - Decisión sobre facturación electrónica DIAN.
 
-> El proyecto se desarrolló y validó en un entorno local con datos ficticios. No se afirma que esta demostración esté en producción.
+> La clínica ya usa IntegralVet en su operación. Las capturas y las pruebas de este repositorio se hicieron en un entorno local con datos ficticios.
 
 ### Ampliaciones futuras (no implementadas)
 

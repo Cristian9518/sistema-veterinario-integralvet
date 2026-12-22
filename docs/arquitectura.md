@@ -2,7 +2,7 @@
 
 **Documento técnico de referencia del caso de estudio.**
 
-Describe cómo está construido IntegralVet, qué decisiones sostienen su operación y qué queda pendiente antes de llevarlo a producción. Está pensado para lectores técnicos y para propietarios que quieran entender el nivel de ingeniería detrás del proyecto.
+Describe cómo está construido IntegralVet, qué decisiones sostienen su operación y qué queda pendiente de validar. Está pensado para lectores técnicos y para propietarios que quieran entender el nivel de ingeniería detrás del proyecto.
 
 > El repositorio no contiene código fuente. Las rutas internas, credenciales, variables de entorno y detalles de infraestructura no se publican. Las capturas usan datos de demostración anonimizados.
 
@@ -208,7 +208,7 @@ Se auditan, entre otras: ventas, pagos, abonos, reembolsos, anulaciones, apertur
 - Solo cachea recursos estáticos y la pantalla offline.
 - Las escrituras y operaciones financieras requieren conexión.
 
-### 7.7 Medidas pendientes antes de producción
+### 7.7 Medidas por validar o documentar
 
 | Medida | Estado |
 |---|---|
@@ -321,9 +321,9 @@ La interfaz de configuración recuerda que los menús y planes que permiten cone
 
 ---
 
-## 11. Límites y ruta a producción
+## 11. Límites y puntos por validar
 
-IntegralVet se desarrolló y validó en un entorno local con datos ficticios. La puesta en producción requiere: HTTPS, variables de entorno y secretos, copias de seguridad y restauración probadas, monitoreo, autorización de tratamiento de datos, pruebas de carga, validación de hardware (impresora térmica, lector, cajón), migración conciliada de datos y decisión sobre facturación electrónica DIAN.
+La clínica ya usa IntegralVet. Las pruebas documentadas aquí se hicieron en un entorno local con datos ficticios; quedan por validar o documentar: HTTPS, variables de entorno y secretos, copias de seguridad y restauración probadas, monitoreo, autorización de tratamiento de datos, pruebas de carga, validación de hardware (impresora térmica, lector, cajón), migración conciliada de datos y decisión sobre facturación electrónica DIAN.
 
 No están implementados: agenda de citas, historia clínica propia (Recorvet es solo lectura), carné de vacunación, WhatsApp automatizado, facturación electrónica DIAN, contabilidad, multi-sede, portal del cliente ni fidelización.
 

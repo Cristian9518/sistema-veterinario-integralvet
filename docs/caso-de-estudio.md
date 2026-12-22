@@ -102,7 +102,7 @@ No se incluyen porcentajes de ahorro ni testimonios porque no se han medido form
 
 ## 6. Límites y aprendizajes
 
-**Pendiente antes de producción:** HTTPS, copias de seguridad y restauración probadas, gestión de secretos, monitoreo, autorización de datos personales, pruebas de carga, validación de impresora/lector/cajón, migración conciliada y decisión sobre facturación electrónica DIAN.
+**Por validar o documentar:** HTTPS, copias de seguridad y restauración probadas, gestión de secretos, monitoreo, autorización de datos personales, pruebas de carga, validación de impresora/lector/cajón, migración conciliada y decisión sobre facturación electrónica DIAN.
 
 **No implementado:** agenda de citas, historia clínica propia, carné de vacunación, WhatsApp automatizado, facturación DIAN, contabilidad, equipos médicos, multi-sede, portal del cliente y fidelización.
 

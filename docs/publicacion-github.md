@@ -96,7 +96,7 @@ No se usan etiquetas genéricas como `web`, `app`, `software` o `programming`.
 - [x] Enlaces al slug nuevo `sistema-veterinario-integralvet`.
 - [x] Documentación alineada con el código actual: OAuth 2.0, 29 herramientas MCP (18 consulta + 11 registro), pacientes, cuentas abiertas y Recorvet de solo lectura.
 - [x] Se aclara que los comprobantes son internos y no DIAN.
-- [x] Se aclara que la demo se validó en local y no se presenta como producción.
+- [x] Se aclara que la clínica ya usa el sistema y que las capturas y pruebas publicadas son de un entorno local con datos ficticios.
 - [x] No se prometen ahorros, productividad ni testimonios no medidos.
 - [x] Sin código fuente, credenciales, tokens ni datos privados.
 
